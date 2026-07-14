@@ -1,29 +1,21 @@
-##### Backend:
+# 👋 Hi, I’m Evgeniy Kapustin
+**Python Backend Developer | FastAPI | Docker | Celery | Redis**
 
-<img align='left' alt='Python' height='32px' src='https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png'/>
-<img align='left' alt='Django' height='32px' src='https://avatars.githubusercontent.com/u/27804?s=200&v=4'/>
-<img align='left' alt='FastApi' height='32px' src='https://user-images.githubusercontent.com/106178214/233633237-8fd37a74-48b0-4004-9a49-34e242e9a9d3.png'/>
-<img align='left' alt='Aiogram' height='32px' src='https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/telegram/telegram.png'/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yevgeniy-kapustin-geo)
+[![Telegram](https://img.shields.io/badge/Telegram-blue?logo=telegram&logoColor=white)](https://t.me/the_yevgeniy)
+[![Upwork](https://img.shields.io/badge/Upwork-success?logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/yevgeniy)
 
-<br/><br/><br/>
+## 🚀 Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/Postgres-336791?logo=postgresql&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-%2300C853?logo=celery&logoColor=white)
 
-##### Database:
+## 📊 GitHub Stats
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=YevgeniyKapustin&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YevgeniyKapustin&layout=compact&theme=radical)
 
-<img align='left' alt='MySQL' height='32px' src='https://user-images.githubusercontent.com/106178214/236391759-f1c8b898-25e0-4b38-936d-3a9fd67df865.png'/>
-<img align='left' alt='PostgresSQL' height='32px' src='https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png'/>
-<img align='left' alt='MongoDB' height='32px' src='https://avatars.githubusercontent.com/u/45120?s=48&v=4'/>
-<img align='left' alt='Redis' height='32px' src='https://avatars.githubusercontent.com/u/1529926?s=88&v=4'/>
-
-<br/><br/><br/>
-
-##### Others:
-
-<img align='left' alt='Git' height='32px' src='https://user-images.githubusercontent.com/106178214/233634416-25d5ed4d-646f-4102-a43f-377e2b1072f4.png'/>
-<img align='left' alt='Docker' height='32px' src='https://avatars.githubusercontent.com/u/7739233?s=48&v=4'/>
-<img align='left' alt='HTML' height='32px' src='https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png'/>
-<img align='left' alt='CSS' height='32px' src='https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png'/>
-<img align='left' alt='Celery' height='32px' src='https://avatars.githubusercontent.com/u/319983?s=48&v=4'/>
-<img align='left' alt='Kafka' height='32px' src='https://avatars.githubusercontent.com/u/47359?s=48&v=4'/>
-
-
-<br/><br/><br/>
+## 🐍 Commit Snake
+![snake gif](https://github.com/YevgeniyKapustin/YevgeniyKapustin/blob/output/github-contribution-grid-snake.svg)
