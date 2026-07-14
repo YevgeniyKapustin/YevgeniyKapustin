@@ -1,4 +1,3 @@
-# 👋 Hi
 **Python Backend Developer | FastAPI | AI Agent**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yevgeniy-kapustin-geo)
