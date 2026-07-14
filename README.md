@@ -1,8 +1,8 @@
 **Python Backend Developer | FastAPI | AI Agent**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yevgeniy-kapustin-geo)
-[![Telegram](https://img.shields.io/badge/Telegram-blue?logo=telegram&logoColor=white)](https://t.me/the_yevgeniy)
 [![Upwork](https://img.shields.io/badge/Upwork-success?logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/yevgeniy)
+[![Telegram](https://img.shields.io/badge/Telegram-blue?logo=telegram&logoColor=white)](https://t.me/the_yevgeniy)
 
 ## 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
