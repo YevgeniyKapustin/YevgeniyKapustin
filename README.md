@@ -1,1 +1,1 @@
-**Python Backend Developer | FastAPI | AI Agents**
+Senior Python Backend Developer | Highload & Clean Architecture | AI Integration
