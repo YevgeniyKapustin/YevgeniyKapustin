@@ -1,1 +1,1 @@
-Senior Python Backend Developer | Highload & AI Integration
+Senior Backend Developer | Highload & AI Integration
